@@ -1,0 +1,53 @@
+Génère un site web moderne, professionnel et responsive pour une entreprise de pressing et blanchisserie industrielle appelée "LAUNDRY ROOM".
+
+Le site doit être développé en HTML, CSS, Bootstrap 5 et JavaScript uniquement (pas de backend).
+
+Style : élégant, propre, couleurs dominantes blanc et bleu clair, design premium et minimaliste.
+
+Le site doit contenir :
+
+Une page d’accueil avec :
+
+Un hero section avec slogan : "Expert du linge blanc et textile délicat"
+
+Un bouton "Demander une collecte"
+
+Une section "À propos" présentant l’expertise de l’entreprise.
+
+Une section "Nos Services" avec icônes :
+
+Pressing professionnel
+
+Blanchisserie industrielle
+
+Nettoyage des chaussures
+
+Service de retouche
+
+Service de teinture
+
+Service de collecte et livraison
+
+Service de nettoyage professionnel
+
+Une section "Comment ça marche" en 4 étapes :
+
+Demande en ligne
+
+Collecte
+
+Traitement
+
+Livraison
+
+Une section témoignages clients (fictifs).
+
+Un formulaire de demande de collecte (Nom, Téléphone, Adresse, Type de linge, Date souhaitée) qui redirige vers WhatsApp avec un message pré-rempli.
+
+Un footer professionnel avec coordonnées, réseaux sociaux et horaires.
+
+Le design doit être responsive mobile-first.
+
+Utiliser Bootstrap 5 CDN.
+
+Le code doit être clair, bien structuré et prêt à être présenté à un client.
